@@ -1,0 +1,4 @@
+# 1. Environment Secrets (CRITICAL)
+.env
+.env.local
+*.pem
